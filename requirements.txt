@@ -1,0 +1,6 @@
+dearpygui>=2.1.1; sys_platform != 'darwin' or platform_machine != 'x86_64'
+dearpygui==2.1.1; sys_platform == 'darwin' and platform_machine == 'x86_64'
+pyserial>=3.5
+numpy>=1.26.0
+Pillow>=10.0.0
+pytest>=8.0.0

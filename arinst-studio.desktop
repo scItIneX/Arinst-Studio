@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Arinst Spectrum Studio
+Comment=Lightweight Spectrum & Tracking Generator Analyzer for Arinst SSA-TG LC R2
+Exec=bash -c 'cd "$(dirname "%k")" && ./run_linux.sh'
+Terminal=false
+Categories=Science;Electronics;Engineering;
