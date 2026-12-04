@@ -117,3 +117,7 @@ pip install pyinstaller
 ├── Start_macOS.command
 └── run_linux.sh
 ```
+
+---
+
+by sctnx with love <3
